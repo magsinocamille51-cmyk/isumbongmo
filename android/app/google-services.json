@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "533991267966",
+    "project_id": "isumbongmo",
+    "storage_bucket": "isumbongmo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:533991267966:android:4664acd67dbc543786c22f",
+        "android_client_info": {
+          "package_name": "com.example.barangaylink"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQhVrWmiHO3HMUp0LNl8SxJ_s6x2F1JE4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
