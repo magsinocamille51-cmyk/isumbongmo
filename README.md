@@ -35,7 +35,7 @@ Register a normal account in the app. In Firebase Console > Firestore Database >
 For Android, add these inside the `<manifest>` element in `android/app/src/main/AndroidManifest.xml`:
 
 ```xml
-<uses-permission android:name="android.permission.CAMERA" />
+
 <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
 <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
 ```
@@ -45,7 +45,7 @@ For iOS, add these keys and descriptions inside the top-level `<dict>` in `ios/R
 ```xml
 <key>NSCameraUsageDescription</key>
 <key>NSLocationWhenInUseUsageDescription</key>
-<string>BarangayLink uses your location to identify where a concern happened.</string>
+<string>isumbonmo uses your location to identify where a concern happened.</string>
 ```
 
 ## 5. Run
