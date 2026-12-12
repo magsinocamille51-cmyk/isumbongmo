@@ -45,7 +45,7 @@ For iOS, add these keys and descriptions inside the top-level `<dict>` in `ios/R
 ```xml
 <key>NSCameraUsageDescription</key>
 <key>NSLocationWhenInUseUsageDescription</key>
-<string>isumbonmo uses your location to identify where a concern happened.</string>
+<string>isumbongmo uses your location to identify where a concern happened.</string>
 ```
 
 ## 5. Run
