@@ -1,4 +1,4 @@
-# BarangayLink Flutter starter project
+# IsumbongMo Flutter starter project
 
 This is a starter implementation for the BarangayLink proposal: resident registration/login, complaint submission and GPS coordinates, live report lists, admin status updates, and resident replies.
 
